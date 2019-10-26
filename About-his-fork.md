@@ -1,5 +1,3 @@
-# About this fork
-
 When I first started studying RPKI, there was a lot of RFC's to read and understand.
 
 Moreover, there are several files involved in this framework, such as manifest, CRL's, certificates and ROAs.
